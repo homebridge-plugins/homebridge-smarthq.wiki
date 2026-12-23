@@ -12,14 +12,14 @@ If the plugin cannot start or log in:
 
 If your SmartHQ account has 2FA turned on, the log shows `Your SmartHQ account has two-factor authentication (2FA) turned on...`
 
-- Check your email or phone for the verification code
+- Check your email for the verification code. The plugin only supports codes sent by email
 - Enter it in the plugin's **2FA Verification Code** setting, then restart Homebridge
 - After one successful login the plugin saves a token, and the code box can be left empty
 
-If the log shows `2FA verification failed: the code was not accepted (wrong or expired)`:
+If the log shows `2FA verification failed: ... was not accepted (wrong or expired)`:
 
-- Restart Homebridge to get a fresh code
-- Enter the new code in **2FA Verification Code**, then restart once more
+- A new code has been emailed to you
+- Enter it in **2FA Verification Code**, then restart Homebridge
 
 ## Devices Not Appearing or Not Responding
 
